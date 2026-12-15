@@ -3,16 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sunset Sino da Paz · DJ SolG · 06.09 às 17h</title>
-<meta name="description" content="DJ SolG toca house, afro house e deep house ao pôr do sol no Monumento Sino da Paz, em Frei Rogério (SC). Dia 06 de setembro, set às 17h, ao ar livre.">
+<title>Sunset Sino da Paz · DJ SolG · como foi</title>
+<meta name="description" content="Assista ao set completo do DJ SolG ao pôr do sol no Monumento Sino da Paz, em Frei Rogério (SC), em 06 de setembro: afro, deep e vocal house, com a tracklist faixa a faixa.">
 <meta name="theme-color" content="#0A0512">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Sunset Sino da Paz · DJ SolG">
-<meta property="og:description" content="06 de setembro, 17h · Monumento Sino da Paz, Frei Rogério (SC). House, afro, deep e organic enquanto o sol cai.">
-<!-- Para a miniatura aparecer no WhatsApp, troque pela URL completa:
-     https://jaozao1337.github.io/sunsetSino/cartaz.png -->
-<meta property="og:image" content="cartaz.png">
+<meta property="og:description" content="O set completo do pôr do sol no Monumento Sino da Paz, Frei Rogério (SC). Assista e veja a tracklist.">
+<meta property="og:image" content="https://jaozao1337.github.io/sunsetSino/cartaz.png">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23FFB93F'/%3E%3C/svg%3E">
@@ -265,6 +263,32 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
 .foot__wa svg{width:15px; height:15px}
 .sr-only{position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0}
 [hidden]{display:none !important}
+
+/* ---------- como foi: vídeo, tracklist, convite ---------- */
+.hero__actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:30px}
+.video{padding:12px; overflow:hidden}
+.video__frame{position:relative; aspect-ratio:16/9; border-radius:12px; overflow:hidden; background:#000}
+.video__frame iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.video__note{margin:16px 4px 4px; font-size:.9rem; color:var(--muted)}
+.tl{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:14px}
+.tl__phase{padding:24px 22px; border-top:3px solid var(--ph)}
+.tl__time{
+  display:inline-flex; align-items:center; gap:8px; cursor:pointer; min-height:40px;
+  font-family:var(--mono); font-size:12px; letter-spacing:.12em; font-weight:700; color:var(--cream);
+  background:transparent; border:1px solid var(--ph); border-radius:999px; padding:0 16px;
+  transition:background .18s ease;
+}
+.tl__time:hover{background:rgba(255,233,206,.08)}
+.tl__time svg{width:12px; height:12px; color:var(--ph)}
+.tl__phase h3{font-family:var(--display); font-weight:800; text-transform:uppercase; font-size:1.05rem; letter-spacing:.01em; color:var(--cream); margin:16px 0 2px}
+.tl__mood{font-size:.86rem; color:var(--muted); margin:0 0 12px}
+.tl__list{list-style:none; margin:0; padding:0}
+.tl__list li{display:flex; gap:12px; padding:9px 0; border-top:1px solid rgba(255,233,206,.1); font-size:.93rem; color:var(--mist)}
+.tl__list li:first-child{border-top:0}
+.tl__n{font-family:var(--mono); font-size:.78rem; color:var(--gold); min-width:22px; padding-top:2px}
+.invite{padding:clamp(26px,4vw,42px)}
+.invite__actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:8px}
+.foot__site{display:inline-block; margin-top:10px; font-family:var(--mono); font-size:12px; letter-spacing:.14em; text-transform:uppercase}
 </style>
 </head>
 
@@ -291,16 +315,20 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
   <!-- HERO -->
   <header class="hero">
     <div class="wrap">
-      <p class="hero__kicker"><b>DJ SolG</b> apresenta</p>
+      <p class="hero__kicker"><b>DJ SolG</b> · como foi</p>
       <h1 class="hero__title"><span>Sunset</span><span>Sino da Paz</span></h1>
       <div class="hero__meta">
         <span><i></i>DOMINGO, 06 de setembro, after Sakura Fest</span>
-        <span><i></i>Set às 17h — <em>chegue antes</em></span>
+        <span><i></i>Do pôr do sol <em>até o escuro</em></span>
         <span><i></i>Monumento Sino da Paz · Frei Rogério, SC</span>
       </div>
-      <p class="hero__line">O som começa às 17h e vai até o escuro. Campo aberto, sem parede em volta e sem tomada por perto: só o sino, o pôr do sol e a caixa ligada.</p>
+      <p class="hero__line">Campo aberto, sem parede em volta e sem tomada por perto: só o sino, o pôr do sol e a caixa ligada. O set foi gravado inteiro — assista abaixo e veja faixa por faixa o que tocou.</p>
+      <div class="hero__actions">
+        <a class="btn" href="#set">Assistir ao set ↓</a>
+        <a class="btn btn--ghost" href="https://jaozao1337.github.io/djsolg/" target="_blank" rel="noopener">Site do DJ SolG ↗</a>
+      </div>
     </div>
-    <div class="wrap"><p class="hero__scroll">Role para ver o sol descer ↓</p></div>
+    <div class="wrap"><p class="hero__scroll">Role para ver o sol descer de novo ↓</p></div>
   </header>
 
   <!-- ESTILOS -->
@@ -315,22 +343,36 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
     </div>
   </div>
 
-  <!-- COMO VAI SER -->
+  <!-- O SET -->
+  <section class="band" id="set">
+    <div class="wrap">
+      <p class="eyebrow">O set completo</p>
+      <h2>Assista ao sunset</h2>
+      <div class="video card">
+        <div class="video__frame" id="set-video" data-video="2fLveyACVVw">
+          <iframe src="https://www.youtube-nocookie.com/embed/2fLveyACVVw" title="DJ SolG — Sunset Sino da Paz" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p class="video__note">Gravado com drone e câmera fixa de frente para a cabine. Também no <a href="https://youtu.be/2fLveyACVVw" target="_blank" rel="noopener">YouTube ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FOI -->
   <section class="band">
     <div class="wrap">
-      <p class="eyebrow">Como vai ser</p>
+      <p class="eyebrow">Como foi</p>
       <div class="facts">
         <div class="fact card">
           <h3>Som</h3>
-          <p>Duas JBL PartyBox abertas em estéreo, uma de cada lado da cabine. Fica no meio para ouvir do jeito certo.</p>
+          <p>Duas JBL PartyBox abertas em estéreo, uma de cada lado da cabine, no meio do campo.</p>
         </div>
         <div class="fact card">
           <h3>Luz</h3>
-          <p>Bastões de LED em tom quente enquanto o sol cai, virando cor cheia quando escurece.</p>
+          <p>Bastões de LED em tom quente enquanto o sol caía, virando cor cheia quando escureceu.</p>
         </div>
         <div class="fact card">
           <h3>Câmera</h3>
-          <p>Drone por cima e câmera fixa de frente para a cabine. A pista vai aparecer no vídeo — dance de acordo.</p>
+          <p>Drone por cima e câmera fixa de frente para a cabine. É daí que saiu o vídeo do set.</p>
         </div>
       </div>
     </div>
@@ -350,81 +392,57 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
         <p class="eyebrow">O lugar</p>
         <h2>Monumento Sino da Paz</h2>
         <p class="lead">Campo aberto no alto de Frei Rogério, com vista limpa para o oeste. É o tipo de lugar onde o pôr do sol dura mais do que devia — e é exatamente por isso que o set é lá.</p>
-        <p>O som começa às 17h, mas venha antes: o estacionamento é o próprio campo e os melhores lugares são os que pegam o sol de frente. O chão é irregular, então calçado fechado ajuda.</p>
+        <p>Vale a visita mesmo sem festa: chegue um pouco antes do sol baixar e fique de frente para o oeste. O chão é irregular, então calçado fechado ajuda.</p>
         <a class="maps" href="https://www.google.com/maps/search/?api=1&query=Monumento+Sino+da+Paz+Frei+Rog%C3%A9rio+SC" target="_blank" rel="noopener">Abrir no Google Maps ↗</a>
       </div>
     </div>
   </section>
 
-  <!-- MOCHILA -->
-  <section class="band" id="mochila">
+  <!-- TRACKLIST -->
+  <section class="band" id="tracklist">
     <div class="wrap">
-      <p class="eyebrow">Checklist da galera</p>
-      <div class="pack__head">
-        <h2 class="pack__title">Leve na mochila</h2>
-        <p class="pack__count" id="pack-count" aria-live="polite">0 de 7 marcados</p>
+      <p class="eyebrow">O que tocou</p>
+      <h2>Tracklist</h2>
+      <p class="lead">23 faixas em 4 fases, do aquecimento ao grand finale. Toque no horário para pular o vídeo até essa parte.</p>
+      <div class="tl">
+        <div class="tl__phase card" style="--ph:#5B8CFF">
+          <button class="tl__time" type="button" data-start="0" aria-label="Ouvir a partir de 00:00"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>00:00 – 30:00</button>
+          <h3>Fase 1 · Aquecimento</h3>
+          <p class="tl__mood">Vibe profunda</p>
+          <ol class="tl__list"><li><span class="tl__n">01</span><span>&amp;ME – The Rapture Pt.III</span></li><li><span class="tl__n">02</span><span>Masšh, Adam Port – All I Got</span></li><li><span class="tl__n">03</span><span>Moderat – More Love (Rampa &amp;ME Remix)</span></li><li><span class="tl__n">04</span><span>Marten Lou – My Love for You</span></li><li><span class="tl__n">05</span><span>Ankhoï – THE FUTURE</span></li><li><span class="tl__n">06</span><span>Sébastien Léger – Lanarka</span></li></ol>
+        </div>
+        <div class="tl__phase card" style="--ph:#FFB93F">
+          <button class="tl__time" type="button" data-start="1800" aria-label="Ouvir a partir de 30:00"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>30:00 – 60:00</button>
+          <h3>Fase 2 · Groove</h3>
+          <p class="tl__mood">O sol caindo, a galera dançando</p>
+          <ol class="tl__list"><li><span class="tl__n">07</span><span>Origins – Sweet Love</span></li><li><span class="tl__n">08</span><span>Luedji Luna, Maz – Banho de Folhas (Maz Remix)</span></li><li><span class="tl__n">09</span><span>Rampa – Les Gout</span></li><li><span class="tl__n">10</span><span>Adam Port – Move</span></li><li><span class="tl__n">11</span><span>HUGEL – Patadas de Ahogado (Rework)</span></li><li><span class="tl__n">12</span><span>Empire Of The Sun – Walking On A Dream (BLOND:ISH Remix)</span></li></ol>
+        </div>
+        <div class="tl__phase card" style="--ph:#FF6B2C">
+          <button class="tl__time" type="button" data-start="3600" aria-label="Ouvir a partir de 60:00"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>60:00 – 90:00</button>
+          <h3>Fase 3 · Peak Time</h3>
+          <p class="tl__mood">Luzes ligadas, pista quente</p>
+          <ol class="tl__list"><li><span class="tl__n">13</span><span>Disclosure – You &amp; Me (Rivo Remix)</span></li><li><span class="tl__n">14</span><span>The Temper Trap – Sweet Disposition (VXSION Remix)</span></li><li><span class="tl__n">15</span><span>CamelPhat – Cola (Club Mix)</span></li><li><span class="tl__n">16</span><span>Warner Case – Summer on the Inside</span></li><li><span class="tl__n">17</span><span>Carlita – Mind Off</span></li><li><span class="tl__n">18</span><span>Tonic Walter – SIGN</span></li><li><span class="tl__n">19</span><span>RÜFÜS DU SOL – On My Knees (Original Mix)</span></li></ol>
+        </div>
+        <div class="tl__phase card" style="--ph:#C38CFF">
+          <button class="tl__time" type="button" data-start="5400" aria-label="Ouvir a partir de 90:00"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>90:00 – 120:00</button>
+          <h3>Fase 4 · Grand Finale</h3>
+          <p class="tl__mood">Épico e emocionante</p>
+          <ol class="tl__list"><li><span class="tl__n">20</span><span>WhoMadeWho – Heartless (Alex Wann Remix)</span></li><li><span class="tl__n">21</span><span>Jan Blomqvist – The Space In Between (Ben Böhmer Remix)</span></li><li><span class="tl__n">22</span><span>RÜFÜS DU SOL – Innerbloom</span></li><li><span class="tl__n">23</span><span>ODESZA – The Last Goodbye</span></li></ol>
+        </div>
       </div>
-      <div class="pack__bar"><div class="pack__fill" id="pack-fill"></div></div>
-
-      <ul class="pack__list" id="pack-list">
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Agasalho ou corta-vento</span><span class="pack__why">O vento vira assim que o sol some.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Cooler com gelo</span><span class="pack__why">Não tem bar no meio do campo. O que você levar é o que vai ter.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Cadeira de praia ou canga</span><span class="pack__why">A grama esfria rápido depois do fim da tarde.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Óculos de sol</span><span class="pack__why">Às 17h o sol ainda bate de frente na pista.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Saco de lixo</span><span class="pack__why">Tudo o que entra volta com a gente. O campo fica como estava.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Lanterna ou luz de cabeça</span><span class="pack__why">Depois que escurece, achar a chave do carro vira missão.</span></span>
-        </button></li>
-        <li><button class="pack__item" type="button" aria-pressed="false">
-          <span class="pack__box"><svg viewBox="0 0 16 16" fill="none" stroke="#150A22" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg></span>
-          <span><span class="pack__name">Repelente e água</span><span class="pack__why">Fim de tarde no campo tem mosquito e tem sede.</span></span>
-        </button></li>
-      </ul>
     </div>
   </section>
 
-  <!-- TRACKS -->
-  <section class="band" id="tracks">
+  <!-- CONVITE -->
+  <section class="band" id="convite">
     <div class="wrap">
-      <p class="eyebrow">Sugestão de tracks</p>
-      <h2>Peça sua música</h2>
-      <p class="lead">Afro, deep, organic, vocal — se cabe no sunset, cabe na lista. Monte a sua e mande direto para o SolG antes do dia 6.</p>
-
-      <div class="tracks card">
-        <form class="tracks__form" id="track-form" autocomplete="off">
-          <label class="sr-only" for="track-input">Nome da música</label>
-          <input class="tracks__input" id="track-input" type="text" maxlength="90" placeholder="Artista — Nome da faixa">
-          <button class="btn" type="submit">Adicionar</button>
-        </form>
-        <p class="tracks__status" id="track-status" role="status"></p>
-
-        <p class="tracks__empty" id="track-empty">Nenhuma faixa ainda. Comece pela que você quer ouvir na hora exata em que o sol encostar no horizonte.</p>
-        <ul class="tracks__list" id="track-list"></ul>
-
-        <div class="tracks__foot" id="track-foot" hidden>
-          <a class="btn" id="track-send" href="https://wa.me/5549988075176" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.41a8.18 8.18 0 012.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
-            Mandar no WhatsApp
-          </a>
-          <button class="btn btn--ghost" type="button" id="track-copy">Copiar lista</button>
-          <button class="btn btn--quiet" type="button" id="track-clear">Limpar</button>
-          <p class="tracks__note">Abre uma conversa com o SolG já com a sua lista escrita. É só apertar enviar.</p>
+      <div class="invite card">
+        <p class="eyebrow">Próximo sunset</p>
+        <h2>Quer um pôr do sol desses na sua festa?</h2>
+        <p class="lead">O SolG leva controladora, notebook, mesa e luzes. Conta a data, o lugar e o clima que você quer.</p>
+        <div class="invite__actions">
+          <a class="btn" href="https://jaozao1337.github.io/djsolg/#orcamento" target="_blank" rel="noopener">Pedir orçamento</a>
+          <a class="btn btn--ghost" href="https://jaozao1337.github.io/djsolg/sets/sunset-sino-da-paz.html" target="_blank" rel="noopener">Página do set no site ↗</a>
         </div>
       </div>
     </div>
@@ -433,7 +451,8 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
   <footer class="foot">
     <div class="wrap">
       <p class="foot__name">DJ SolG · Sunset Sino da Paz</p>
-      <p class="foot__meta">06.09 · 17h · Frei Rogério, SC · até o sol sumir</p>
+      <p class="foot__meta">06.09 · Frei Rogério, SC · foi até o sol sumir</p>
+      <a class="foot__site" href="https://jaozao1337.github.io/djsolg/">jaozao1337.github.io/djsolg</a><br>
       <a class="foot__wa" href="https://wa.me/5549988075176" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.15h-.01c-1.52 0-3.01-.41-4.31-1.18l-.31-.18-3.2.84.85-3.12-.2-.32a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.41a8.18 8.18 0 012.41 5.82c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.03s.87 2.35.99 2.51c.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
         Falar com o SolG
@@ -444,9 +463,6 @@ p{margin:0 0 16px; max-width:62ch; color:var(--mist)}
 </div>
 
 <script>
-/* Número do DJ, só dígitos: 55 (país) + 49 (DDD) + número */
-var WHATSAPP = '5549988075176';
-
 /* ---------- céu: escurece conforme a página desce ---------- */
 (function(){
   var root = document.documentElement, ticking = false;
@@ -481,122 +497,16 @@ var WHATSAPP = '5549988075176';
   if(img.complete && img.naturalWidth === 0){ tentarProximo(); }
 })();
 
-/* ---------- checklist ---------- */
+/* ---------- tracklist: pula o vídeo para o início de cada fase ---------- */
 (function(){
-  var items = Array.prototype.slice.call(document.querySelectorAll('.pack__item'));
-  var count = document.getElementById('pack-count'), fill = document.getElementById('pack-fill');
-  function refresh(){
-    var on = items.filter(function(b){ return b.getAttribute('aria-pressed') === 'true'; }).length;
-    count.textContent = on + ' de ' + items.length + (on === items.length ? ' — mochila pronta' : ' marcados');
-    fill.style.width = (on / items.length * 100) + '%';
-  }
-  items.forEach(function(b){
+  var box = document.getElementById('set-video');
+  Array.prototype.forEach.call(document.querySelectorAll('.tl__time[data-start]'), function(b){
     b.addEventListener('click', function(){
-      b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
-      refresh();
+      var f = box.querySelector('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + box.getAttribute('data-video') + '?start=' + b.getAttribute('data-start') + '&autoplay=1';
+      box.scrollIntoView({behavior:'smooth', block:'center'});
     });
   });
-  refresh();
-})();
-
-/* ---------- sugestão de tracks ---------- */
-(function(){
-  var form = document.getElementById('track-form');
-  var input = document.getElementById('track-input');
-  var list = document.getElementById('track-list');
-  var empty = document.getElementById('track-empty');
-  var foot = document.getElementById('track-foot');
-  var status = document.getElementById('track-status');
-  var send = document.getElementById('track-send');
-  var tracks = [];
-  var timer;
-
-  function say(msg){
-    status.textContent = msg;
-    clearTimeout(timer);
-    timer = setTimeout(function(){ status.textContent = ''; }, 3600);
-  }
-
-  function mensagem(){
-    return 'Fala, SolG! Minhas sugestões pro Sunset Sino da Paz:\n\n'
-         + tracks.map(function(t){ return '• ' + t; }).join('\n');
-  }
-
-  function render(){
-    list.textContent = '';
-    tracks.forEach(function(name, i){
-      var li = document.createElement('li');
-      li.className = 'track';
-
-      var disc = document.createElement('span');
-      disc.className = 'track__disc';
-
-      var label = document.createElement('span');
-      label.className = 'track__name';
-      label.textContent = name;
-
-      var del = document.createElement('button');
-      del.className = 'track__del';
-      del.type = 'button';
-      del.textContent = '×';
-      del.setAttribute('aria-label', 'Remover ' + name);
-      del.addEventListener('click', function(){
-        tracks.splice(i, 1);
-        render();
-        say('Faixa removida.');
-      });
-
-      li.appendChild(disc); li.appendChild(label); li.appendChild(del);
-      list.appendChild(li);
-    });
-
-    empty.hidden = tracks.length > 0;
-    foot.hidden = tracks.length === 0;
-    send.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(mensagem());
-  }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var value = input.value.trim().replace(/\s+/g, ' ');
-    if(!value){ say('Escreva o nome da faixa primeiro.'); input.focus(); return; }
-    var dupe = tracks.some(function(t){ return t.toLowerCase() === value.toLowerCase(); });
-    if(dupe){ say('Essa já está na lista.'); return; }
-    tracks.push(value);
-    input.value = '';
-    input.focus();
-    render();
-    say('Adicionada. Quando terminar, manda no WhatsApp.');
-  });
-
-  document.getElementById('track-copy').addEventListener('click', function(){
-    var text = mensagem();
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text).then(
-        function(){ say('Lista copiada.'); },
-        function(){ fallback(text); }
-      );
-    } else { fallback(text); }
-  });
-
-  function fallback(text){
-    var ta = document.createElement('textarea');
-    ta.value = text;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); say('Lista copiada.'); }
-    catch(err){ say('Não deu para copiar. Selecione a lista na mão.'); }
-    document.body.removeChild(ta);
-  }
-
-  document.getElementById('track-clear').addEventListener('click', function(){
-    tracks = [];
-    render();
-    say('Lista zerada.');
-  });
-
-  render();
 })();
 </script>
 </body>
